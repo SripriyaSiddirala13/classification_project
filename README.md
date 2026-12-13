@@ -119,20 +119,4 @@ The model is evaluated using:
 - Recall
 - F1-Score
 
-## 🔮 Future Enhancements
-
-- Experiment with advanced classification algorithms.
-- Improve model performance through hyperparameter tuning.
-- Implement feature importance and explainable AI.
-- Develop student risk monitoring dashboards.
-- Integrate early intervention and student support recommendations.
-
-## 👩‍💻 Author
-
-**Student Dropout Risk Prediction System**
-
-Developed as a Machine Learning project to explore predictive analytics and practical ML deployment.
-
----
-
 ⭐ If you find this project useful, consider giving it a star!
